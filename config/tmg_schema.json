@@ -1,0 +1,4057 @@
+[
+  {
+    "name": "vb_voterbase_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "legal_commercial_model_usage_ok",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "meta_has_cb",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "meta_has_fec",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "meta_has_gsyn",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "meta_has_enh",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "meta_has_vhsyn",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "meta_has_intp",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "meta_has_cell",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "meta_has_ts",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "meta_intp_match_level",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_smartid",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_household_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_smartvan_id",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_county_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterid",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_exact_track",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_exact_address_track",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_firsttimeseen_voterid",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_voterfile_update_date",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_version_number",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_processed_date",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_first_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_middle_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_last_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_name_suffix",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_full_address",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_city",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_state",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_zip",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_zip4",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_street_number",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_pre_directional",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_street_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_street_suffix",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_post_directional",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_unit_designator",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_secondary_number",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_effective_date",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_address_usps_address_code",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_address_carrier_route",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_address_dpv_confirm_code",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_address_dpv_footnote",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_move_type",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_ncoa_return_code",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_vacancy_flag",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_coa_address_source",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_phone",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_registration_status",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_dob",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_age",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_dob",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_gender",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_race",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_marital_status",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_voter_status",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_registration_date",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_earliest_registration_date",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_race",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_dob",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_yob",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_age",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_phone",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_source_state",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_county_code",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_county_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_cd",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_sd",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_hd",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_township",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_ward",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_precinct_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_precinct_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_national_precinct_code",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_county_council",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_city_council",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_municipal_district",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_school_district",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_school_board",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_judicial_district",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_county_code",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_county_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_cd",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_sd",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_hd",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_township",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_ward",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_precinct_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_precinct_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_county_council",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_city_council",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_municipal_district",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_school_district",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_school_board",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_judicial_district",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_latitude",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_longitude",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_level",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_census_id",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_dma",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_dma_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_place",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_place_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_reg_latitude",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_reg_longitude",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_reg_level",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_reg_census_id",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_reg_dma",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_reg_dma_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_reg_place",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_reg_place_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_address_deliverability_indicator",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_address_improvement_type",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_tsmart_dwelling_type",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_move_distance",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_move_direction",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_mover_status",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_mover_registration_status",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_phone_presence_flag",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_phone_listed",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_phone_type",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_phone_match_code",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_phone_last_validated",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_dob_source",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_gender_source",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_race_source",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vap_source",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_deceased_flag",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_deceased_flag_date_of_death",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_mailable_flag",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_missing_occupancy_flag",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_absentee_status",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_early_voter_status",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_pav",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_general_votes",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_primary_votes",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_voterbase_voter_score",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2025",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2024",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2023",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2022",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2021",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2020",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2019",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2018",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2017",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2016",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2015",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2014",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2013",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_g2012",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2025",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2025_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2024",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2024_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2023",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2023_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2022",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2022_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2021",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2021_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2020",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2020_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2019",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2019_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2018",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2018_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2017",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2017_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2016",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2016_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2015",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2015_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2014",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2014_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2013",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2013_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2012",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_p2012_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2025",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2024",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2023",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2022",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2021",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2020",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2019",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2018",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2017",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2016",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2015",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2014",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2013",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_m2012",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_pp2024",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_pp2024_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_pp2020",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_pp2020_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_pp2016",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_pp2016_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_pp2012",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_pp2012_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_address_1",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_address_2",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_city",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_state",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_zip",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_zip4",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_cass_address_full",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_cass_city",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_cass_state",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_cass_zip",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_cass_zip4",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_cass_street_num",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_cass_pre_directional",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_cass_street_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_cass_street_suffix",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_cass_post_directional",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_cass_unit_designator",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_reg_cass_apt_num",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_reg_address_usps_address_code",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_reg_address_carrier_route",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_reg_address_dpv_confirm_code",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_reg_address_dpv_footnote",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_mail_street",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_mail_city",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_mail_state",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_mail_zip5",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_mail_zip4",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_mail_house_number",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_mail_pre_direction",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_mail_street_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_mail_street_type",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_mail_post_direction",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_mail_apt_type",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_vf_mail_apt_num",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_license_hunting",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vb_license_fishing",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_contribution_source_state",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_tsmart_contribution_date_first",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_tsmart_contribution_date_last",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_tsmart_number_of_contributions",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_tsmart_contribution_amt",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_tsmart_contribution_amt_avg",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_pro_environment",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_pro_business",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_pro_gun",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_labor",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_trial_attorneys",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_pro_police_fire",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_progressive_org",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_conservative_org",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_pro_lgbtq",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_anti_lgbtq",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_pro_choice",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_anti_choice",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_healthcare",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_energy",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_cand_dem",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_cand_rep",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_cand_fem",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_mult_orgs",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_donor_to_mult_cands",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_use_research",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_use_political",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_use_nonprofit",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_use_commercial",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_max_use_research",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_max_use_political",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_max_use_nonprofit",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cb_max_use_commercial",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_contributor_zip",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_totalcontributions",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_totalcontributionamount",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_avgcontributionamount",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_firstcontributiondate",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_lastcontributiondate",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_cooperative",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_corporation",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_delegate",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_house",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_independent_expenditure",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_labor_organization",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_membership_organization",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_national_party_organization",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_non_qualified_party",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_presidential",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_qualified_party",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_senate",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_trade_association",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_democrat",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_otherparty",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_republican",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_zip_contributioncategory_unaffiliated",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_totalcontributions",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_totalcontributions_pct",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_totalcontributionamount",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_totalcontributionamount_pct",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_firstcontributiondate",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_lastcontributiondate",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_cooperative",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_corporation",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_delegate",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_house",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_independent_expenditure",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_labor_organization",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_membership_organization",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_national_party_organization",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_non_qualified_party",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_presidential",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_qualified_party",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_senate",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_trade_association",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_democrat",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_democrat_pct",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_otherparty",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_otherparty_pct",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_republican",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_republican_pct",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_unaffiliated",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_contributioncategory_unaffiliated_pct",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fec_ind_avgcontributionamount",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_sum_individuals_in_hh",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_sum_female",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_pct_female",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_sum_male",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_pct_male",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_sum_gender_unknown",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_pct_gender_unknown",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_sum_total_votes_cast_count",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_pct_registered",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_sum_dem_primary_votes_cast_count",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_sum_rep_primary_votes_cast_count",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_sum_primary_votes_cast_count",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_sum_hh_democrat",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_sum_hh_republican",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_average_age",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_pct_36_to_64_age",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_pct_65_plus_age",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_pct_less_than_35_age",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_pct_unknown_age",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_distinct_last_names_in_hh",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_distinct_races_in_hh",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_distinct_phones_in_hh",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_sum_fec_contribution_count_republican",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_sum_fec_contribution_count_democrat",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_total_votes_per_person",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_total_primary_votes_person",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_pct_dem_primary_votes",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_pct_of_dems_per_registered_count",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_pct_of_dems_in_hh",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_total_fec_contributions",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_hh_pct_of_dem_fec_contributions",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_pct_female",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_pct_male",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_pct_gender_unknown",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_pct_age_36_to_64",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_pct_age_65_plus",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_pct_age_less_than_35",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_pct_age_unknown",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_pct_black",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_pct_hispanic",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_sum_fec_contribution_count_democrat",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_sum_fec_contribution_count_republican",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_pct_dem_primary_votes",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_pct_registered_dem",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip9_pct_dem_fec_contributions",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip5_sum_individuals_in_zip5",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip5_sum_primary_votes_cast_count",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip5_sum_dem_primary_votes_cast_count",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip5_sum_registered",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip5_sum_unregistered",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip5_sum_zip5_democrat",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip5_sum_zip5_republican",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip5_sum_fec_contribution_count_democrat",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip5_sum_fec_contribution_count_republican",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip5_pct_dem_primary_votes",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip5_pct_of_dems_per_reg_count",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip5_total_fec_contributions",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_zip5_pct_of_dem_fec_contributions",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_county_sum_individual_in_county",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_county_sum_fec_contribution_count_republican",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_county_sum_fec_contribution_count_democrat",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_county_total_fec_contributions",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gsyn_synth_county_pct_of_dem_fec_contributions",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "enh_addr_size",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "enh_addr_code",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "enh_tsmart_enhanced_hh_size",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "enh_tsmart_enhanced_hh_code",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "enh_tsmart_enhanced_reg_code",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "enh_tsmart_enhanced_party_code",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "enh_tsmart_enhanced_hh_num_males",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "enh_tsmart_enhanced_hh_num_females",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "enh_tsmart_enhanced_hh_num_registered",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "enh_tsmart_enhanced_hh_num_unregistered",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "enh_tsmart_enhanced_hh_num_dems",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "enh_tsmart_enhanced_hh_num_reps",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "enh_tsmart_enhanced_hh_num_others",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_gender",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_age",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_dob",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_vacant",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_msa",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cbsa",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_county_size_code",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_length_of_residence",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_owner_renter",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_dwelling_type",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_estimated_income_range",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_marital_status",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_single_parent",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_senior_in_household",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_number_of_adults_in_household",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_spanish_speaker_in_household",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_soho",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_veteran_in_household",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_credit_card_user",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_networth_range",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_charitable_donor",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_home_value_range",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_education",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_occupation",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ethnicity",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_religion",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_language",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_child_present_in_household",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_child_present_under_6",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_child_present_6_to_10",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_child_present_11_to_15",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_child_present_16_to_17",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_number_of_children_in_household",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_real_property_year_built",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_real_property_mobile_home",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_real_property_has_pool",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_real_property_has_fireplace",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_accessory",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_apparel",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_audio",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_auto",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_aviation",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_bargains",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_bible",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_boatsail",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_books",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_business",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_camp",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_catalog",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_collectibles",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_computers",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_cooking",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_beauty",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_crafts",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_culturearts",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_currevent",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_diy",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_electronics",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_equestrian",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_family",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_fiction",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_fishing",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_fitness",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_food",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_fundraising",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_games",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_garden",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_merchandise",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_giftgivr",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_giftee",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_gifts",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_gourmet",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_health",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_history",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_holiday",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_homedecr",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_homeliv",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_housewares",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_humor",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_hunting",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_inspiration",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_kidapp",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_mags",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_menapp",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_motorcycles",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_music",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_moneymaking",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_outdoors",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_pfin",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_pets",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_photoproc",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_photo",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_publish",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_pub_cooking",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_pub_family",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_pub_garden",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_pub_giftgivr",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_pub_giftee",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_pub_homedecr",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_pub_homeliv",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_pub_outdoors",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_science",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_sports",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_travel",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_tvmovies",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_wildlife",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_woman",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_womapp",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ms_womfash",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_history_american_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_apparel_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_apparel_accessory_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_apparel_kids_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_apparel_men_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_apparel_menfash_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_apparel_women_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_apparel_womfash_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_insurance_auto_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_auto_trucks_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_auto_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_aviation_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_bargains_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_beauty_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_bible_index",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_publish_books_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_business_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_business_homeoffice_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_catalog_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_donor_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_family_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_family_teen_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_family_young_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_collectibles_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_college_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_computers_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_continuity_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_cooking_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_crafts_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_crafts_crochet_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_crafts_knit_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_crafts_needlepoint_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_crafts_quilt_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_crafts_sew_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_cc_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_credit_repair_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_credit_report_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_culturearts_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_currevent_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_diy_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_education_seekers_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_electronics_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_fiction_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_gambling_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_games_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_gardening_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_giftgivr_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_gourmet_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_health_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_insurance_health_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_health_diet_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_health_fitness_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_hightech_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_hispanic_index",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_history_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_hobbies_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_homedecr_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_homeliv_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_equestrian_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_inspiration_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_insurance_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_internet_access_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_internet_buy_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_internet_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_job_seekers_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_publish_mags_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_publish_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_mobile_apps_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_motorcycles_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_music_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_nonfiction_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_moneymaking_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_outdoors_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_outdoors_boatsail_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_outdoors_camp_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_outdoors_fishing_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_outdoors_hunting_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_outdoors_huntfish_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_pfin_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_ego_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_pets_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_pets_cats_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_pets_dogs_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_photoproc_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_photog_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_conservative_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_liberal_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_social_networking_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_sports_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_sports_baseball_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_sports_basketball_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_sports_biking_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_sports_football_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_sports_golf_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_sports_hockey_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_sports_running_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_sports_ski_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_sports_soccer_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_sports_swimming_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_sports_tennis_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_sweeps_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_travel_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_travel_cruise_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_travel_rv_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_travel_us_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_tvmovies_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_wildlife_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_connex_household_clusters",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_connex_neighborhood_clusters",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_connex_family_clusters",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_connex_messaging_clusters",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_connex_digital_clusters",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_connex_generation_clusters",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_connex_generation_groups",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_connex_stage_clusters",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_connex_stage_groups",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_media_heavyusage_magazine",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_media_heavyusage_newspaper",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_media_heavyusage_radio",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_media_heavyusage_ptradio",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_media_heavyusage_tv",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_media_heavyusage_internet",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_media_heavyusage_odrmda",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_socialusage30_fb",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_socialusage30_insta",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_socialusage30_lnkin",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_socialusage30_pint",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_socialusage30_twitter",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_socialusage30_youtube",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_strmsub_prime",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_strmsub_hulu",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_strmsub_netflix",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_smrtphn_typeowns_android",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_smrtphn_typeowns_iphone",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_homeimprove12_any",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_homeremodel12_any",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_political_partyaff_democrat",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_political_partyaff_gop",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_political_partyaff_ind",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_political_outlk_vconserv",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_political_outlk_swconserv",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_political_outlk_mid",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_political_outlk_swliberal",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_political_outlk_vliberal",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_onlineshopseg_offline",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_onlineshopseg_trad",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_onlineshopseg_straitfwd",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_onlineshopseg_dealseek",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_onlineshopseg_qualseek",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_techtudeseg_phobes",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_techtudeseg_laggrds",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_techtudeseg_xploit",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_techtudeseg_gamer",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_techtudeseg_thusiast",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_techtudeseg_xplor",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_dnr_contrib_pbs",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_dnr_contrib_npr",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_dnr_contrib_religious",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_dnr_contrib_arts",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_dnr_contrib_edu",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_dnr_contrib_enviro",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_dnr_contrib_health",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_dnr_contrib_pol",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_dnr_contrib_socserv",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_dnr_contrib_nonrel",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_dnr_contribamt_high",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_ct_volunteer_chtyorg",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_water",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_population_density",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_housing_units_density",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_white",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_black",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_native_american",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_asian",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_pacific_islander",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_race_other",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_multi_racial",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_hispanic",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_age_18plus",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_population_male",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_age_18_24",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_age_25_34",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_age_35_44",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_age_45_54",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_age_55_64",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_age_65plus",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_median_age",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_average_household_size",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_household_family",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percent_household_family_spouse",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percentage_housing_occupied",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percentage_housing_rented",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percentage_housing_owned",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_census_percentage_housing_vacant_seasonal",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_food_delivery_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_online_pay_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_upscale_shop_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "intp_cpi_wholesale_shop_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_g2024_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_g2022_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_g2020_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_g2018_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_g2016_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_g2014_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_g2012_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_p2024_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_p2022_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_p2020_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_p2018_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_p2016_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_p2014_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_p2012_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_pp2024_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_pp2020_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_pp2016_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_pp2012_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_g2023_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_g2021_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_g2019_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_g2017_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_g2015_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_g2013_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_p2023_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_p2021_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_p2019_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_p2017_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_p2015_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vhsyn_vf_p2013_synthetic",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "tsp_cell_tsmart_wireless_connectivity_score",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cell_tsmart_wireless_confidence_score",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cell_tsmart_wireless_source",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cell_tsmart_wireless_multisource_count",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cell_tsmart_match_level",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cell_tsmart_address_level_match",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "cell_tsmart_change_flag",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_partisan_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_presidential_general_turnout_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_midterm_general_turnout_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_offyear_general_turnout_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_presidential_primary_turnout_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_non_presidential_primary_turnout_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_local_voter_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_ideology_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_moral_authority_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_moral_care_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_moral_equality_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_moral_equity_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_moral_loyalty_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_moral_purity_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_children_present_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_college_graduate_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_high_school_only_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_marriage_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_income_rank_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_catholic_raw_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_evangelical_raw_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_prochoice_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_path_to_citizen_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_climate_change_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_gun_control_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_paid_leave_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_minimum_wage_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_campaign_finance_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_working_class_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_activist_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_trump_support_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_gunowner_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_veteran_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_progressive_tax_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_ideology_enhanced_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_jewish_raw_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_labor_union_support_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_mormon_raw_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_non_religious_raw_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_cannabis_legal_support_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_marriage_equality_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_evav_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_evav_timing_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_biden_support_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_recession_sensitivity_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_yale_climate_alarmed_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_homeowner_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_cord_cutter_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_dataforprogress_child_tax_credit_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_issue_motivation_abortion_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_yale_climate_dismissive_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_vista_partisan_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_doublenegative_dem_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_doublenegative_gop_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_ccwa_care_voter_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_doublenegative_downballot_dem_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_doublenegative_downballot_gop_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_harris_support_score",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_urbanicity",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmart_urbanicity_rank",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_reg_urbanicity",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_reg_urbanicity_rank",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmr_race",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmr_p_white",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmr_p_black",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmr_p_hisp",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmr_p_natam",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "ts_tsmr_p_asian",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  }
+]
